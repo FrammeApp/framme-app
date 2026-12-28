@@ -2,6 +2,14 @@
 
 Todas as atualizações oficiais do **Framme App** são registradas aqui.
 
+## [v.1.2.1] - 2026-12-28
+
+### Melhorias
+- Quem instala pela primeira vez já encontra a logo da Framme como imagem inicial. Dá para trocar em *Conteúdos → Imagens*.
+
+### Correções
+- PC desligado: a imagem escolhida em *Conteúdos → Imagens* agora é gravada também na Framme. Antes, ela continuava mostrando a imagem antiga. Para manter imagens diferentes, desligue *Usar também com o PC desligado*.
+
 ## [v.1.2.0] - 2026-12-27
 
 ### Novidades

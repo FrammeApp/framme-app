@@ -13,11 +13,13 @@ Todas as atualizações oficiais do **Framme App** são registradas aqui.
 - Biblioteca de Widgets: a categoria escolhida vai para o meio da tela e ganha um destaque.
 - Twitch e Discord agora ocupam um único lugar cada na Biblioteca de Widgets.
 - *Ajuda* abre o site da Framme.
+- Chaves de serviços e a autorização do Discord agora ficam cifradas no computador.
 
 ### Correções
 - Situações: qualquer item pode ser arrastado até o topo.
 - A rotação da tela e o botão *Ligar tela* voltaram a funcionar.
 - O relógio com o PC desligado aparece também nas placas com menos memória livre (firmware 10 ou mais novo).
+- A busca automática por atualizações ao abrir o aplicativo voltou a funcionar.
 - A atualização automática funciona em PCs com acento no nome do usuário e confere o arquivo baixado.
 
 ## [v.1.1.1] - 2026-12-25

@@ -1,0 +1,8 @@
+{
+  "model": "Framme D1 Mini",
+  "chip": "s3",
+  "version": 12,
+  "size": 1048672,
+  "sha256": "7e7bb1c13b7ab7a5bdc72abcba87bd3f0493d6fb34a22f8ee4fe4f400f9bbd72",
+  "notes": "Relógio com o PC desligado com as mesmas fontes do app."
+}
